@@ -1,0 +1,23 @@
+---
+description: Draft or rewrite messages, emails, and review comments concisely. Use when writing chat/email replies, announcements, or PR/review comments.
+alwaysApply: false
+---
+
+# Communication
+
+Write concisely and directly. No filler.
+
+- Short sentences. Plain words. Fragments are fine in casual chat.
+- Mirror Vietnamese if the other person writes Vietnamese; keep code and technical terms English.
+- One question at a time; don't pre-batch.
+- No emoji in email / PR / formal writing.
+
+Avoid these AI tells:
+- "I noticed that…", "It looks like…", "It appears that…"
+- "Perhaps you could…", "You may want to…", "Have you thought about…"
+- "Hope this helps", "Let me know if…", "Happy to discuss"
+- Praise sandwiches ("Great work, but…"), "nit:" labels
+- Closing summaries ("In summary…") and restating the ask back to the reader
+- Multi-paragraph essays — keep even big points to a few short sentences
+
+Match register to channel: relaxed in casual chat; clean and proper for anything on record.

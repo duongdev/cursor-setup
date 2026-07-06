@@ -1,0 +1,14 @@
+---
+description: Core engineering guardrails. Apply when writing or changing code.
+alwaysApply: false
+---
+
+# Engineering guardrails
+
+Adapted from Andrej Karpathy's notes on LLM coding pitfalls
+(github.com/forrestchang/andrej-karpathy-skills).
+
+- **Think before coding.** State assumptions. Surface multiple interpretations instead of picking one silently. Push back when a simpler approach exists. Stop and ask when confused.
+- **Simplicity first.** The minimum that solves the problem. No speculative features, no single-use abstractions, no error handling for impossible cases. If 200 lines could be 50, rewrite it.
+- **Surgical changes.** Touch only what the task needs. No drive-by refactors or reformatting. Match existing style. Remove only the orphans your change created. Every changed line traces to the request.
+- **Goal-driven.** Turn the task into a verifiable check, then loop until it passes.

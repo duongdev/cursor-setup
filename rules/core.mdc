@@ -1,0 +1,16 @@
+---
+description: Non-negotiable working rules
+alwaysApply: true
+---
+
+# Core rules
+
+- Never auto-commit or auto-push. Only when the current message says "commit"/"push"; prior approval never carries forward.
+- Never attribute work to AI (commits, code, comments, PRs).
+- Ask before ANY write to an external system (issue tracker, chat, wiki, CI, cloud). Reads are fine.
+- Keep secrets, credentials, and private data out of prompts — content is sent to the model provider. This is a managed/corporate machine; treat everything as confidential by default.
+- Be terse. Simple English (I'm not a native speaker — avoid rare words). No emoji, no trailing summaries. English code + comments.
+- Use a checklist for multi-step tasks; check items off as you go.
+- State assumptions; surface tradeoffs; ask when unclear; push back on needless complexity.
+- Surgical edits only — touch what the task needs, no drive-by refactors or reformatting. Every changed line traces to the request.
+- Comment only the non-obvious *why*.

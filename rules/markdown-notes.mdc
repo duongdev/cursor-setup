@@ -1,0 +1,14 @@
+---
+description: Note-taking discipline for markdown
+globs: **/*.md
+alwaysApply: false
+---
+
+# Markdown notes
+
+- Plain markdown. Don't reformat, rewrap, or restructure a file you weren't asked to change.
+- Preserve existing links, code blocks, and frontmatter exactly.
+- No decorative emoji, no AI headers ("Summary:", "Recommendations:") unless asked.
+- Terse. Bullets over prose.
+- Keep private or confidential content out of notes — content is sent to the model provider.
+- Back notes with git; turn off format-on-save so nothing rewrites silently.
